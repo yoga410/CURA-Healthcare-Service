@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_Healthcare</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>011e0175-a6ab-46dc-b8ec-a43910c2c2af</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>e96e5fc6-63a8-44c9-9fad-c53df236a5a3</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a937ae4b-e563-4744-83e5-79f1cf1dc4dd</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>68ef8020-8cbf-418e-962d-9a14ff5aaf8b</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>68585799-d60d-4bab-9d3e-4dd4032ecde4</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>5949b568-45e4-4390-b3a9-2c4225efbf95</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'John Doe'</defaultValue>
+      <description></description>
+      <id>e96e5fc6-63a8-44c9-9fad-c53df236a5a3</id>
+      <masked>false</masked>
+      <name>varUN</name>
+   </variable>
+   <variable>
+      <defaultValue>'ThisIsNotAPassword'</defaultValue>
+      <description></description>
+      <id>a937ae4b-e563-4744-83e5-79f1cf1dc4dd</id>
+      <masked>false</masked>
+      <name>varPWD</name>
+   </variable>
+   <variable>
+      <defaultValue>'Seoul CURA Healthcare Center'</defaultValue>
+      <description></description>
+      <id>68ef8020-8cbf-418e-962d-9a14ff5aaf8b</id>
+      <masked>false</masked>
+      <name>varFacility</name>
+   </variable>
+   <variable>
+      <defaultValue>'29/04/2025'</defaultValue>
+      <description></description>
+      <id>68585799-d60d-4bab-9d3e-4dd4032ecde4</id>
+      <masked>false</masked>
+      <name>varVisitDate</name>
+   </variable>
+   <variable>
+      <defaultValue>'Headache and body pains'</defaultValue>
+      <description></description>
+      <id>5949b568-45e4-4390-b3a9-2c4225efbf95</id>
+      <masked>false</masked>
+      <name>varComment</name>
+   </variable>
+</TestCaseEntity>
